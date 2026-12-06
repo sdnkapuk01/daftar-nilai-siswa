@@ -44,6 +44,23 @@
       pointer-events: none;
       transition: opacity 0.45s ease-out;
     }
+    /* Optimasi mode cetak agar iframe tidak memotong halaman laporan */
+    @media print {
+      html, body {
+        height: auto !important;
+        overflow: visible !important;
+        background: #ffffff !important;
+      }
+      #splashScreen, #printHelperBar {
+        display: none !important;
+      }
+      #gasFrame {
+        position: static !important;
+        width: 100% !important;
+        height: 100vh !important;
+        overflow: visible !important;
+      }
+    }
   </style>
 </head>
 <body>
